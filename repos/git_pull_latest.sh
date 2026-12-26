@@ -7,11 +7,11 @@ SEC=$2
 #if there're any changes in the lab deadlines, please update them here
 # =============================
 if [ $LAB -eq 1 ] && [ $SEC -eq 1 ]; then
-  DEADLINE="2025-12-05 00:00" # lab 1 sec 1
+  DEADLINE="2026-11-23 23:59" # lab 1 sec 1
 elif [ $LAB -eq 1 ] && [ $SEC -eq 2 ]; then
-  DEADLINE="2025-12-08 00:00" # lab 1 sec 2
+  DEADLINE="2025-11-26 23:59" # lab 1 sec 2
 elif [ $LAB -eq 2 ] && [ $SEC -eq 1 ]; then
-  DEADLINE="2025-12-11 00:00" # lab 2 sec 1
+  DEADLINE="2025-12-11 23:59" # lab 2 sec 1
 elif [ $LAB -eq 2 ] && [ $SEC -eq 2 ]; then
   DEADLINE="2025-12-14 00:00" # lab 2 sec 2
 elif [ $LAB -eq 3 ] && [ $SEC -eq 1 ]; then
